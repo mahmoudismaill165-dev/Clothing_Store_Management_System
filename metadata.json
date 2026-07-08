@@ -1,0 +1,6 @@
+{
+  "name": "Clothing Store POS & Management System",
+  "description": "A professional full-stack Point of Sale (POS) and inventory management system designed for apparel stores. Features real-time multi-device cloud synchronization via Firebase, offline-first reliability, barcode scanning, detailed variant tracking (size/color), supplier ledger, customer CRM with loyalty points, expenses logs, and visual analytics dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
